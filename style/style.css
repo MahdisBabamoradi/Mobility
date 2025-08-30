@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: grey;
+    color: white;
+    text-align: center;
+}
+nav{
+    width: 100%;
+    position: sticky;
+    top: 0;
+    background-color: rgba(150, 150, 150, .5);
+}
+ul{
+    width: 100%;
+    display: flex;
+    /* flex-direction: row; */
+    justify-content: space-around;
+}
+li{
+    list-style: none;
+}
+li>a{
+    display: inline-block;
+    text-decoration: none;
+    padding: 16px;
+}
+li>a:hover{
+    background-color: rgba(150, 150, 150, 1);
+    color: #fff;
+}
+section>p{
+    margin: 30px auto;
+    width: 50%;
+}
+main{
+    display: flex;
+    margin-top: 30px;
+}
+footer{
+    padding: 30px 16px;
+    background-color: grey;
+    display: flex;
+    margin-top: 30px;
+}
+footer>section{
+    flex: 1;
+}
+footer>section>a{
+    display: block;
+    color: #fff;
+    text-align: center;
+}
+main>section{
+    flex: 1;
+}
+#contactus{
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    color: #fff;
+}
+#Shopnow{
+    text-decoration: none;
+    background-color: transparent;
+    border: .5px solid grey;
+    padding: 16px;
+    border-radius: 50px;
+    
+}
+@media(max-width:700px){
+    ul{
+        display: flex;
+        flex-direction: column;
+    }
+}
